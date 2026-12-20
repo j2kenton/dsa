@@ -17,7 +17,7 @@
   "devDependencies": {
     "archiver": "^8.0.0",
     "chrome-webstore-upload-cli": "^4.0.2",
-    "jsdom": "^24.1.0",
+    "jsdom": "^31.3.0",
     "puppeteer": "^26.3.0",
     "vitest": "^2.1.8"
   }
